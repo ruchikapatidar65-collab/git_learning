@@ -1,0 +1,6 @@
+ git-git is a verson control software system that tracks changes in your
+ files over time. It is open source distributed software.It is used to changes 
+in sources code and coordinate work among multiple developers.
+
+ github- github is a cloud -based platform that hosts git 
+repositories for online backup and tean collaboration
