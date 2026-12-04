@@ -1,11 +1,24 @@
-git status
+git status- checks current state of your working directory,showing which 
+files have been modified.
 
 
-git init
+git init- creates a brand-new,empty git repository in your 
+current folder by adding a hidden / 
+   .git
+
+git add- for all changes moves modified ornew files
+ into the staging area. 
 
 
-git add 
+
+git commit -m "message"- permanently saves your staged changes 
+to the local repository
+
+git pish =updates yout local commits a remote repository
 
 
+git checkout- switches your working directory to a different branch 
 
-git commit -m "message"
+
+git restore <file> - discards uncommited edits in your
+ working directory and reverts the file .
