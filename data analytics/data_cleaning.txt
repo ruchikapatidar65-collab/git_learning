@@ -1,0 +1,2 @@
+it is the process of finding and fixing or removing inaccurate,
+incomplete,duplicate or improperly formatted records in a dataset.

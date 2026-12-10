@@ -1,0 +1,2 @@
+it is the process of converting raw data from 
+one format structure,or scale into another.

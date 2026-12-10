@@ -1,0 +1,3 @@
+EDA=exploratory data analysis
+organsing,version-controlling,and sharing data analysis notebooks,
+scripts and visualization on platforms.
