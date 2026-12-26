@@ -6,18 +6,17 @@ git init- creates a brand-new,empty git repository in your
 current folder by adding a hidden / 
    .git
 
-git add- for all changes moves modified ornew files
+git add . - for all changes moves modified ornew files
  into the staging area. 
-
 
 
 git commit -m "message"- permanently saves your staged changes 
 to the local repository
 
-git pish =updates yout local commits a remote repository
+git push = updates yout local commits a remote repository
 
 
-git checkout- switches your working directory to a different branch 
+git checkout - switches your working directory to a different branch 
 
 
 git restore <file> - discards uncommited edits in your
